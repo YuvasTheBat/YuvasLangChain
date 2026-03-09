@@ -1,0 +1,26 @@
+customer_id,first_name,last_name,email,phone,country,city,age,purchase_amount,membership_status
+C001,Rajesh,Kumar,rajesh.kumar@email.com,+91-9876543210,India,Mumbai,34,15000,Gold
+C002,Priya,Sharma,priya.sharma@email.com,+91-9876543211,India,Delhi,28,8500,Silver
+C003,John,Smith,john.smith@email.com,+1-555-0101,USA,New York,45,22000,Platinum
+C004,Sarah,Johnson,sarah.j@email.com,+1-555-0102,USA,Los Angeles,31,12000,Gold
+C005,Wei,Chen,wei.chen@email.com,+86-138-0000-1234,China,Shanghai,29,9500,Silver
+C006,Aisha,Mohammed,aisha.m@email.com,+971-50-123-4567,UAE,Dubai,36,18500,Platinum
+C007,Carlos,Garcia,carlos.g@email.com,+52-55-1234-5678,Mexico,Mexico City,42,14000,Gold
+C008,Emma,Williams,emma.w@email.com,+44-20-7946-0958,UK,London,27,7800,Bronze
+C009,Yuki,Tanaka,yuki.t@email.com,+81-3-1234-5678,Japan,Tokyo,33,16500,Gold
+C010,Maria,Rodriguez,maria.r@email.com,+34-91-123-4567,Spain,Madrid,38,11000,Silver
+C011,Ahmed,Ali,ahmed.ali@email.com,+20-10-1234-5678,Egypt,Cairo,41,13500,Gold
+C012,Sophie,Martin,sophie.m@email.com,+33-1-42-86-82-00,France,Paris,30,9800,Silver
+C013,Lucas,Silva,lucas.silva@email.com,+55-11-98765-4321,Brazil,São Paulo,26,6500,Bronze
+C014,Fatima,Hassan,fatima.h@email.com,+966-50-123-4567,Saudi Arabia,Riyadh,35,17000,Platinum
+C015,Michael,Brown,michael.b@email.com,+1-555-0103,USA,Chicago,48,24000,Platinum
+C016,Ananya,Reddy,ananya.r@email.com,+91-9876543212,India,Bangalore,25,5500,Bronze
+C017,Daniel,Lee,daniel.lee@email.com,+82-2-1234-5678,South Korea,Seoul,32,14500,Gold
+C018,Isabella,Rossi,isabella.r@email.com,+39-06-1234-5678,Italy,Rome,37,10500,Silver
+C019,Mohammed,Khan,mohammed.k@email.com,+92-300-1234567,Pakistan,Karachi,43,12500,Gold
+C020,Olivia,Taylor,olivia.t@email.com,+61-2-9876-5432,Australia,Sydney,29,8800,Silver
+C021,Hassan,Mahmoud,hassan.m@email.com,+20-12-3456-7890,Egypt,Alexandria,31,7200,Bronze
+C022,Emily,Wilson,emily.w@email.com,+1-555-0104,USA,Houston,34,15500,Gold
+C023,Arjun,Patel,arjun.patel@email.com,+91-9876543213,India,Ahmedabad,40,19000,Platinum
+C024,Nina,Petrov,nina.p@email.com,+7-495-123-4567,Russia,Moscow,36,13000,Gold
+C025,James,Anderson,james.a@email.com,+44-161-123-4567,UK,Manchester,44,20500,Platinum
